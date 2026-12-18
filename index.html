@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>온라인 서명 만들기 | 손글씨 사인 그리기 · 투명 PNG 저장 - 도구모아24</title>
+<meta name="description" content="마우스, 터치펜, 손가락으로 직접 서명하고 투명 배경 PNG로 저장하세요. 펜 색상과 굵기 선택, 획 되돌리기, 여백 자동 자르기를 지원합니다.">
+<link rel="canonical" href="https://sign.toolmoa24.com/">
+<meta name="theme-color" content="#f7f8fc">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sign.toolmoa24.com/">
+<meta property="og:title" content="온라인 서명 만들기 · 도구모아24">
+<meta property="og:description" content="직접 그린 사인에서 빈 여백을 잘라 문서에 넣을 수 있는 PNG 이미지로 저장하세요.">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1CV1XVZ0NC"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-1CV1XVZ0NC');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9264947296424606" crossorigin="anonymous"></script>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#171b27;--muted:#5d657c;--blue:#5146e5;--line:#e1e4ee;--tint:#f0efff}
+body{margin:0;background:#f7f8fc;color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;word-break:keep-all;letter-spacing:-.025em}
+button,input,select{font:inherit;color:inherit;accent-color:var(--blue)}button,a,select{cursor:pointer;touch-action:manipulation}button{background:#fff;border:1px solid var(--line);font-weight:650;border-radius:10px;padding:10px 15px;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap}
+button:hover:not(:disabled){background:#f3f4fa}button:disabled{opacity:.4;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #948bff;outline-offset:2px}
+a{text-decoration:none;color:var(--muted)}a:hover{color:var(--blue)}[hidden]{display:none!important}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.wrap,main,footer{width:min(1140px,92%);margin:auto}.row,.wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}.wrap{height:68px}
+.brand{display:flex;gap:11px;color:var(--ink);font-size:20px;font-weight:850;align-items:center;letter-spacing:-.05em}
+.mark{display:grid;grid-template-columns:repeat(2,12px);gap:3px;transform:rotate(-7deg)}.mark b{height:12px;border-radius:4px;background:var(--blue)}.mark b:nth-child(2){background:#a89dfb;transform:translate(2px,-2px)}.mark b:nth-child(3){background:#7c72f7}
+nav{display:flex;gap:24px;font-size:14px;font-weight:600}
+h1,h2,p{margin:0}h1{font-size:clamp(29px,4vw,38px);letter-spacing:-.055em;line-height:1.3;margin-bottom:7px}h2{font-size:19px;letter-spacing:-.04em}p,small{color:var(--muted)}
+.hero{margin:36px 0 22px}.primary{background:var(--blue);color:white;border-color:var(--blue);padding:12px 21px}.primary:hover:not(:disabled){background:#4035cc}
+
+:root{--mono:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+body{overflow-wrap:anywhere}svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8;flex:none}
+button{font-size:14px}button:active:not(:disabled){transform:translateY(1px)}
+.card{background:white;min-width:0;border:1px solid var(--line);border-radius:17px;box-shadow:0 3px 8px #1d1c4004}
+
+iframe{display:block;width:100%;border:0;height:528px}
+.privacy{display:flex;gap:7px;align-items:center;font-size:13px;margin:12px 1px 21px}.privacy svg{width:16px;height:16px}
+.guide{padding:22px 26px;margin-bottom:18px}.guide h2{font-size:18px}.guide p{font-size:14px;margin-top:9px;line-height:1.8}.guide strong{color:var(--ink)}
+footer{font-size:13px;padding:0 0 28px;color:var(--muted)}footer a{color:#4841b2;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:790px){.hero{margin:23px 0 15px}.wrap,main,footer{max-width:670px}.wrap{height:60px}.brand{font-size:18px}nav{font-size:13px;gap:15px}.hero h1{font-size:28px}.hero p{font-size:14px}.guide{padding:18px}.guide p{font-size:13px}.privacy{align-items:flex-start}.privacy svg{margin-top:3px}iframe{height:805px}}
+</style></head>
+<body><header><div class="wrap"><a class="brand" href="https://toolmoa24.com/"><i class="mark" aria-hidden="true"><b></b><b></b><b></b><b></b></i>도구모아24</a><nav><a href="#guide">사용법</a><a href="https://toolmoa24.com/">전체 도구</a></nav></div></header>
+
+<main>
+<section class="hero"><h1>온라인 서명 만들기</h1><p>마우스나 손가락으로 직접 서명하고 문서에 넣을 PNG 파일로 저장하세요.</p></section>
+<noscript>그림판을 사용하려면 브라우저에서 자바스크립트를 켜 주세요.</noscript>
+<iframe id="pad" title="서명 그리기와 PNG 저장" sandbox="allow-scripts allow-downloads" referrerpolicy="no-referrer" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;ko&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27;; style-src &#x27;unsafe-inline&#x27;; img-src blob: data:; connect-src &#x27;none&#x27;; form-action &#x27;none&#x27;; base-uri &#x27;none&#x27;&quot;&gt;
+&lt;title&gt;서명 그림판&lt;/title&gt;&lt;style&gt;
+*{box-sizing:border-box}
+:root{--ink:#171b27;--muted:#5d657c;--blue:#5146e5;--line:#e1e4ee;--tint:#f0efff}
+body{margin:0;background:#f7f8fc;color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,&#x27;Apple SD Gothic Neo&#x27;,&#x27;Malgun Gothic&#x27;,system-ui,sans-serif;word-break:keep-all;letter-spacing:-.025em}
+button,input,select{font:inherit;color:inherit;accent-color:var(--blue)}button,a,select{cursor:pointer;touch-action:manipulation}button{background:#fff;border:1px solid var(--line);font-weight:650;border-radius:10px;padding:10px 15px;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap}
+button:hover:not(:disabled){background:#f3f4fa}button:disabled{opacity:.4;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #948bff;outline-offset:2px}
+a{text-decoration:none;color:var(--muted)}a:hover{color:var(--blue)}[hidden]{display:none!important}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.wrap,main,footer{width:min(1140px,92%);margin:auto}.row,.wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}.wrap{height:68px}
+.brand{display:flex;gap:11px;color:var(--ink);font-size:20px;font-weight:850;align-items:center;letter-spacing:-.05em}
+.mark{display:grid;grid-template-columns:repeat(2,12px);gap:3px;transform:rotate(-7deg)}.mark b{height:12px;border-radius:4px;background:var(--blue)}.mark b:nth-child(2){background:#a89dfb;transform:translate(2px,-2px)}.mark b:nth-child(3){background:#7c72f7}
+nav{display:flex;gap:24px;font-size:14px;font-weight:600}
+h1,h2,p{margin:0}h1{font-size:clamp(29px,4vw,38px);letter-spacing:-.055em;line-height:1.3;margin-bottom:7px}h2{font-size:19px;letter-spacing:-.04em}p,small{color:var(--muted)}
+.hero{margin:36px 0 22px}.primary{background:var(--blue);color:white;border-color:var(--blue);padding:12px 21px}.primary:hover:not(:disabled){background:#4035cc}
+
+:root{--mono:ui-monospace,&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace}
+body{overflow-wrap:anywhere}svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8;flex:none}
+button{font-size:14px}button:active:not(:disabled){transform:translateY(1px)}
+.card{background:white;min-width:0;border:1px solid var(--line);border-radius:17px;box-shadow:0 3px 8px #1d1c4004}
+body{margin:0;overflow-wrap:anywhere}.layout{display:grid;grid-template-columns:minmax(0,1fr) 332px;gap:20px;align-items:start}
+.editor{overflow:hidden}.tools,.actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:15px 20px;min-height:65px}.actions{padding-block:12px;min-height:56px}
+.group{display:flex;align-items:center;gap:8px}.label,.tools label{font-size:14px;font-weight:650;margin-right:6px}
+.inks{gap:11px}.inks button{border:0;background:var(--color);width:26px;height:26px;padding:0;color:white;border-radius:50%}
+.inks button:hover:not(:disabled){background:var(--color);outline:2px solid #cdccf7;outline-offset:2px}
+.inks button[aria-pressed=true]{outline:2px solid var(--color);outline-offset:3px}.inks button[aria-pressed=true]:after{content:&quot;&quot;;width:9px;height:5px;border:2px solid #fff;border-right:0;border-top:0;transform:rotate(-45deg) translateY(-1px)}
+#width{width:112px;margin:0}output{line-height:1;color:var(--blue);font:600 13px var(--mono);min-width:23px;text-align:center}#dotbox{width:18px;display:grid;place-items:center}#dot{width:6px;height:6px;border-radius:50%;background:#161823}
+#sheet{position:relative;border-block:1px solid var(--line);background:white}
+#paper{display:block;width:100%;height:auto;aspect-ratio:32/15;position:relative;z-index:2;cursor:crosshair;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#rule{position:absolute;left:7%;right:7%;top:78%;border-top:1.5px dashed #c4ccdf;pointer-events:none}
+#rule:before{content:&quot;×&quot;;font-size:22px;position:absolute;bottom:-5px;left:0;line-height:1.1;color:#afb9d0;background:#fff;padding-right:8px}
+#prompt{color:#737c96;display:flex;align-items:center;flex-direction:column;gap:11px;position:absolute;inset:0;justify-content:center;padding-bottom:4%;pointer-events:none}
+#prompt svg{width:47px;height:47px;color:#746bea;stroke-width:1.6}
+.actions button{color:#424b65;border:0;font-size:13px;padding:7px 8px;gap:5px}.actions button svg{width:17px;height:17px}
+.actions button:disabled{opacity:.48}#clear{color:#a23d40}#confirm{padding:11px 16px;background:#fff3ef;color:#873332;font-size:13px;display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+#confirm button{padding:5px 11px;font-size:13px}#purge{background:#a33837;color:white}
+aside{padding:21px 22px}h2{font-size:18px}.settings{display:grid;gap:13px}.settings label{display:flex;align-items:center;gap:7px;font-size:14px;font-weight:550;cursor:pointer}
+input[type=checkbox]{width:17px;height:17px;margin:0}
+#preview{height:139px;margin:15px 0 8px;border:1px solid #e4e5ef;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:9px}
+#preview.grid,.sq{background:repeating-conic-gradient(#e9eaf1 0 25%,#fff 0 50%) 0 0/16px 16px}
+#preview canvas{max-height:100%;max-width:100%;width:auto;height:auto;display:block}
+#ph{color:#66718a;font-size:13px;background:#fffd;padding:5px 10px;border-radius:7px}
+#size{text-align:center;color:#5d657c;font-size:13px;min-height:21px;font-variant-numeric:tabular-nums;margin-bottom:13px}
+.switch{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:6px}.switch button{width:100%;padding:8px 10px;font-size:14px;gap:7px}
+.switch button[aria-pressed=true]{color:#4636d2;border-color:#8279f0;background:#f2f1ff}
+.sq{width:16px;height:16px;background-size:8px 8px;border:1px solid #c4c9db;border-radius:4px;display:inline-block}.sq.white{background:white}
+#save{width:100%;min-height:46px;margin-top:16px}.primary:disabled{opacity:.48}
+#status{font-size:13px;text-align:center;line-height:1.5;color:#453cb0;margin-top:8px}
+#status:empty{display:none}
+@media(max-width:1000px){.layout{grid-template-columns:minmax(0,1fr) 297px;gap:14px}.tools,.actions{padding:13px 15px;gap:8px}.inks{gap:9px}#width{width:91px}.tools label,.label{margin-right:2px}.actions .group{gap:3px}aside{padding:17px}#preview{height:116px}#prompt svg{width:39px;height:39px}}
+@media(max-width:790px){.layout{grid-template-columns:minmax(0,1fr);gap:14px}.tools{min-height:56px}.actions{min-height:48px;padding-block:8px}.card{border-radius:14px}aside{display:grid;grid-template-columns:1fr 1fr;gap:8px 20px}aside h2,#status{grid-column:1/-1}#preview{margin:4px 0 7px;height:129px}#size{margin:0}#save{margin-top:13px}.settings{gap:10px}#prompt{gap:6px}}
+@media(max-width:560px){.tools{padding:12px 14px;gap:12px}.tools .group{justify-content:flex-start;width:100%}.inks{gap:16px}.inks button{width:25px;height:25px}.tools label,.label{width:49px;margin:0;font-size:13px}#width{flex:1;margin-left:8px}.actions{padding:8px 9px}.actions button{font-size:12px;padding:8px 5px}.actions button svg{width:15px}.actions button{gap:4px}#prompt svg{width:30px;height:30px}#prompt{font-size:13px}.settings label{font-size:13px}aside{display:block;padding:15px 16px}aside h2{font-size:16px}#preview{margin-top:10px;height:104px}#size{margin-bottom:8px}.settings{grid-template-columns:1fr 1fr;gap:12px}.settings&gt;div{grid-column:1/-1}.settings .label{display:none}.switch{margin:0}.card{border-radius:13px}}
+@media(max-width:360px){.actions button svg{display:none}.tools .inks{gap:10px}.settings label{font-size:12px}.settings{gap:8px}}
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+&lt;div class=&quot;layout&quot; id=&quot;layout&quot;&gt;
+&lt;section class=&quot;card editor&quot; aria-label=&quot;서명 그리기&quot;&gt;
+&lt;div class=&quot;tools&quot;&gt;
+&lt;div class=&quot;group inks&quot; role=&quot;group&quot; aria-label=&quot;펜 색상&quot;&gt;
+&lt;span class=&quot;label&quot;&gt;펜 색상&lt;/span&gt;
+&lt;button data-ink=&quot;#161823&quot; style=&quot;--color:#161823&quot; aria-label=&quot;검정&quot; title=&quot;검정&quot; aria-pressed=&quot;true&quot;&gt;&lt;/button&gt;
+&lt;button data-ink=&quot;#234EBC&quot; style=&quot;--color:#234EBC&quot; aria-label=&quot;파랑&quot; title=&quot;파랑&quot; aria-pressed=&quot;false&quot;&gt;&lt;/button&gt;
+&lt;button data-ink=&quot;#C52C40&quot; style=&quot;--color:#C52C40&quot; aria-label=&quot;빨강&quot; title=&quot;빨강&quot; aria-pressed=&quot;false&quot;&gt;&lt;/button&gt;
+&lt;button data-ink=&quot;#027362&quot; style=&quot;--color:#027362&quot; aria-label=&quot;초록&quot; title=&quot;초록&quot; aria-pressed=&quot;false&quot;&gt;&lt;/button&gt;
+&lt;button data-ink=&quot;#7245BD&quot; style=&quot;--color:#7245BD&quot; aria-label=&quot;보라&quot; title=&quot;보라&quot; aria-pressed=&quot;false&quot;&gt;&lt;/button&gt;
+&lt;/div&gt;
+&lt;div class=&quot;group&quot;&gt;&lt;label for=&quot;width&quot;&gt;펜 굵기&lt;/label&gt;&lt;input type=&quot;range&quot; id=&quot;width&quot; min=&quot;2&quot; max=&quot;32&quot; value=&quot;9&quot;&gt;&lt;span id=&quot;dotbox&quot;&gt;&lt;i id=&quot;dot&quot;&gt;&lt;/i&gt;&lt;/span&gt;&lt;output id=&quot;value&quot; for=&quot;width&quot;&gt;9&lt;/output&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;sheet&quot;&gt;
+&lt;div id=&quot;prompt&quot;&gt;&lt;svg viewBox=&quot;0 0 48 48&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;m30 8 10 10m-6-14a4 4 0 0 1 6 0l4 4a4 4 0 0 1 0 6L21 37 7 41l4-14Z&quot; fill=&quot;#eeecff&quot;/&gt;&lt;path d=&quot;m11 27 10 10m-5-5 15-15M7 41c14-3 12 5 21 1s9-1 14-2&quot; /&gt;&lt;/svg&gt;여기에 서명하세요&lt;/div&gt;
+&lt;div id=&quot;rule&quot;&gt;&lt;/div&gt;
+&lt;canvas id=&quot;paper&quot; width=&quot;1920&quot; height=&quot;900&quot; aria-label=&quot;마우스 또는 손가락으로 서명하는 영역&quot;&gt;캔버스를 지원하는 브라우저를 사용하세요.&lt;/canvas&gt;
+&lt;/div&gt;
+&lt;div class=&quot;actions&quot;&gt;
+&lt;div class=&quot;group&quot;&gt;&lt;button id=&quot;undo&quot; disabled&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M4 9h10a6 6 0 0 1 0 12h-3M9 4 4 9l5 5&quot;/&gt;&lt;/svg&gt;되돌리기&lt;/button&gt;
+&lt;button id=&quot;redo&quot; disabled&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M20 9H10a6 6 0 0 0 0 12h3m2-17 5 5-5 5&quot;/&gt;&lt;/svg&gt;다시 실행&lt;/button&gt;&lt;/div&gt;
+&lt;button id=&quot;clear&quot; disabled&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M4 6h16M9 6V3h6v3M6 7l1 14h10l1-14M10 10v7m4-7v7&quot;/&gt;&lt;/svg&gt;전체 지우기&lt;/button&gt;
+&lt;/div&gt;
+&lt;div id=&quot;confirm&quot; hidden&gt;&lt;span&gt;되돌리기 기록도 함께 지울까요?&lt;/span&gt;&lt;div class=&quot;group&quot;&gt;&lt;button id=&quot;cancel&quot;&gt;취소&lt;/button&gt;&lt;button id=&quot;purge&quot;&gt;지우기&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/section&gt;
+&lt;aside class=&quot;card&quot;&gt;
+&lt;h2&gt;저장 미리보기&lt;/h2&gt;
+&lt;div&gt;&lt;div id=&quot;preview&quot; class=&quot;grid&quot;&gt;&lt;span id=&quot;ph&quot;&gt;서명하면 여기에 표시돼요&lt;/span&gt;&lt;canvas hidden id=&quot;result&quot; width=&quot;1&quot; height=&quot;1&quot; aria-label=&quot;저장될 서명 이미지&quot;&gt;&lt;/canvas&gt;&lt;/div&gt;
+&lt;p id=&quot;size&quot; aria-live=&quot;polite&quot;&gt;PNG · 투명 배경&lt;/p&gt;&lt;/div&gt;
+&lt;div&gt;
+&lt;div class=&quot;settings&quot;&gt;
+&lt;div&gt;&lt;span class=&quot;label&quot;&gt;배경&lt;/span&gt;&lt;div class=&quot;switch&quot; role=&quot;group&quot; aria-label=&quot;저장 배경&quot;&gt;
+&lt;button id=&quot;transparent&quot; aria-pressed=&quot;true&quot;&gt;&lt;i class=&quot;sq&quot;&gt;&lt;/i&gt;투명&lt;/button&gt;
+&lt;button id=&quot;white&quot; aria-pressed=&quot;false&quot;&gt;&lt;i class=&quot;sq white&quot;&gt;&lt;/i&gt;흰색&lt;/button&gt;
+&lt;/div&gt;&lt;/div&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot; id=&quot;trim&quot; checked&gt;여백 자동 자르기&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot; id=&quot;guide&quot; checked&gt;기준선 표시&lt;/label&gt;
+&lt;/div&gt;
+&lt;button class=&quot;primary&quot; id=&quot;save&quot; disabled&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M12 3v13m-5-5 5 5 5-5M4 15v5h16v-5&quot;/&gt;&lt;/svg&gt;서명 PNG 저장&lt;/button&gt;&lt;/div&gt;
+&lt;p id=&quot;status&quot; role=&quot;status&quot;&gt;&lt;/p&gt;
+&lt;/aside&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+(()=&gt;{
+&quot;use strict&quot;;
+function pointAt(x,y,rect,w,h) {
+  return {x:Math.min(w,Math.max(0,(x-rect.left)*w/rect.width)),
+          y:Math.min(h,Math.max(0,(y-rect.top)*h/rect.height))};
+}
+function paintStroke(ctx,stroke) {
+  const p=stroke.points;
+  if(!p.length)return;
+  ctx.save();
+  ctx.fillStyle=ctx.strokeStyle=stroke.color;
+  ctx.lineWidth=stroke.width;ctx.lineCap=&#x27;round&#x27;;ctx.lineJoin=&#x27;round&#x27;;
+  ctx.beginPath();
+  if(p.length===1||p.every(v=&gt;v.x===p[0].x&amp;&amp;v.y===p[0].y)){
+    ctx.arc(p[0].x,p[0].y,stroke.width/2,0,Math.PI*2);ctx.fill();
+  }else{
+    ctx.moveTo(p[0].x,p[0].y);
+    for(let i=1;i&lt;p.length-1;i++){
+      const a=p[i],b=p[i+1];
+      ctx.quadraticCurveTo(a.x,a.y,(a.x+b.x)/2,(a.y+b.y)/2);
+    }
+    ctx.lineTo(p[p.length-1].x,p[p.length-1].y);ctx.stroke();
+  }
+  ctx.restore();
+}
+function inkBounds(ctx,pad=0) {
+  const w=ctx.canvas.width,h=ctx.canvas.height;
+  const px=ctx.getImageData(0,0,w,h).data;
+  let l=w,t=h,r=-1,b=-1;
+  for(let y=0;y&lt;h;y++){
+    for(let x=0,i=4*y*w+3;x&lt;w;x++,i+=4){
+      if(!px[i])continue;
+      if(x&lt;l)l=x;if(x&gt;r)r=x;if(y&lt;t)t=y;if(y&gt;b)b=y;
+    }
+  }
+  if(r&lt;0)return null;
+  pad=Math.max(0,Math.floor(pad));
+  const x=Math.max(0,l-pad),y=Math.max(0,t-pad);
+  return {x,y,w:Math.min(w,r+1+pad)-x,h:Math.min(h,b+1+pad)-y};
+}
+const $=id=&gt;document.getElementById(id);
+const paper=$(&#x27;paper&#x27;), preview=$(&#x27;result&#x27;), width=paper.width, height=paper.height;
+const ctx=paper.getContext(&#x27;2d&#x27;,{willReadFrequently:true}), out=preview.getContext(&#x27;2d&#x27;);
+const base=document.createElement(&#x27;canvas&#x27;);
+base.width=width;base.height=height;
+const stored=base.getContext(&#x27;2d&#x27;,{willReadFrequently:true});
+const pens=Array.from(document.querySelectorAll(&#x27;button[data-ink]&#x27;));
+let ink=pens[0].dataset.ink, white=false, active=null, bounds=null, frame=0;
+const done=[],later=[];
+function dimensions(){
+ const h=$(&#x27;layout&#x27;).getBoundingClientRect().height;
+ if(h&gt;0)window.parent.postMessage({type:&#x27;sign-height&#x27;,h},&#x27;*&#x27;);
+}
+if(typeof ResizeObserver===&#x27;function&#x27;)new ResizeObserver(dimensions).observe($(&#x27;layout&#x27;));
+window.addEventListener(&#x27;resize&#x27;,dimensions);
+window.addEventListener(&#x27;load&#x27;,dimensions);
+function tell(s=&#x27;&#x27;){$(&#x27;status&#x27;).textContent=s;dimensions()}
+function penInfo(){
+ const w=Number($(&#x27;width&#x27;).value);
+ $(&#x27;value&#x27;).textContent=w;
+ const dot=$(&#x27;dot&#x27;);dot.style.width=dot.style.height=Math.max(2,w/2)+&#x27;px&#x27;;dot.style.backgroundColor=ink;
+}
+pens.forEach(p=&gt;p.onclick=()=&gt;{
+ ink=p.dataset.ink;
+ pens.forEach(b=&gt;b.setAttribute(&#x27;aria-pressed&#x27;,String(p===b)));
+ penInfo();
+});
+$(&#x27;width&#x27;).oninput=penInfo;
+function controls(){
+ $(&#x27;prompt&#x27;).hidden=!!active||!!bounds;
+ $(&#x27;save&#x27;).disabled=!!active||!bounds;
+ $(&#x27;undo&#x27;).disabled=!!active||!done.length;
+ $(&#x27;redo&#x27;).disabled=!!active||!later.length;
+ $(&#x27;clear&#x27;).disabled=!!active||(!done.length&amp;&amp;!later.length);
+}
+function updatePreview(){
+ controls();
+ $(&#x27;ph&#x27;).hidden=!!bounds;
+ preview.hidden=!bounds;
+ $(&#x27;preview&#x27;).classList.toggle(&#x27;grid&#x27;,!white);
+ $(&#x27;transparent&#x27;).setAttribute(&#x27;aria-pressed&#x27;,String(!white));
+ $(&#x27;white&#x27;).setAttribute(&#x27;aria-pressed&#x27;,String(white));
+ const label=white?&#x27;흰색 배경&#x27;:&#x27;투명 배경&#x27;;
+ if(!bounds){
+   preview.width=preview.height=1;
+   $(&#x27;size&#x27;).textContent=&#x27;PNG · &#x27;+label;
+   return;
+ }
+ const b=$(&#x27;trim&#x27;).checked?bounds:{x:0,y:0,w:width,h:height};
+ preview.width=b.w;preview.height=b.h;
+ if(white){out.fillStyle=&#x27;#ffffff&#x27;;out.fillRect(0,0,b.w,b.h)}
+ out.imageSmoothingEnabled=false;
+ out.drawImage(base,b.x,b.y,b.w,b.h,0,0,b.w,b.h);
+ $(&#x27;size&#x27;).textContent=b.w+&#x27; × &#x27;+b.h+&#x27; px · &#x27;+label;
+}
+function render(){
+ ctx.clearRect(0,0,width,height);
+ ctx.imageSmoothingEnabled=false;
+ ctx.drawImage(base,0,0);
+ if(active)paintStroke(ctx,active);
+}
+function sync(rebuild){
+ if(frame){cancelAnimationFrame(frame);frame=0}
+ if(rebuild){
+   stored.clearRect(0,0,width,height);
+   for(const s of done)paintStroke(stored,s);
+ }
+ bounds=done.length?inkBounds(stored,28):null;
+ render();updatePreview();$(&#x27;confirm&#x27;).hidden=true;tell();
+}
+function collect(e){
+ const r=paper.getBoundingClientRect();
+ if(!r.width||!r.height)return;
+ const segment=typeof e.getCoalescedEvents===&#x27;function&#x27;?e.getCoalescedEvents():[];
+ const add=v=&gt;{
+   const p=pointAt(v.clientX,v.clientY,r,width,height);
+   const last=active.points[active.points.length-1];
+   if(!last||Math.hypot(p.x-last.x,p.y-last.y)&gt;.35)active.points.push(p);
+ };
+ for(const item of segment)add(item);
+ add(e);
+}
+paper.onpointerdown=e=&gt;{
+ if(active||e.button!==0||e.isPrimary===false)return;
+ e.preventDefault();
+ $(&#x27;confirm&#x27;).hidden=true;
+ tell();
+ active={pointer:e.pointerId,points:[],width:Number($(&#x27;width&#x27;).value),color:ink};
+ try{paper.setPointerCapture(e.pointerId)}catch{}
+ collect(e);controls();render();
+};
+paper.onpointermove=e=&gt;{
+ if(!active||active.pointer!==e.pointerId)return;
+ collect(e);
+ if(!frame)frame=requestAnimationFrame(()=&gt;{frame=0;render()});
+};
+function end(e){
+ if(!active||e&amp;&amp;e.pointerId!==active.pointer)return;
+ if(e&amp;&amp;e.type===&#x27;pointerup&#x27;)collect(e);
+ if(active.points.length){
+   paintStroke(stored,active);
+   done.push(active);later.length=0;
+ }
+ active=null;sync(false);
+}
+paper.onpointerup=paper.onpointercancel=paper.onlostpointercapture=end;
+paper.oncontextmenu=e=&gt;e.preventDefault();
+window.addEventListener(&#x27;pointerup&#x27;,end);
+window.addEventListener(&#x27;blur&#x27;,()=&gt;end());
+$(&#x27;undo&#x27;).onclick=()=&gt;{if(!active&amp;&amp;done.length){later.push(done.pop());sync(true)}};
+$(&#x27;redo&#x27;).onclick=()=&gt;{if(!active&amp;&amp;later.length){done.push(later.pop());sync(true)}};
+$(&#x27;clear&#x27;).onclick=()=&gt;{$(&#x27;confirm&#x27;).hidden=false;dimensions()};
+$(&#x27;cancel&#x27;).onclick=()=&gt;{$(&#x27;confirm&#x27;).hidden=true;dimensions()};
+$(&#x27;purge&#x27;).onclick=()=&gt;{
+ if(active)return;
+ done.length=0;later.length=0;sync(true);tell(&#x27;서명과 되돌리기 기록을 지웠어요.&#x27;);
+};
+$(&#x27;guide&#x27;).onchange=()=&gt;{$(&#x27;rule&#x27;).hidden=!$(&#x27;guide&#x27;).checked};
+$(&#x27;transparent&#x27;).onclick=()=&gt;{white=false;updatePreview();tell()};
+$(&#x27;white&#x27;).onclick=()=&gt;{white=true;updatePreview();tell()};
+$(&#x27;trim&#x27;).onchange=()=&gt;{updatePreview();tell()};
+window.addEventListener(&#x27;keydown&#x27;,e=&gt;{
+ if(active||!(e.ctrlKey||e.metaKey)||e.altKey)return;
+ const key=e.key.toLowerCase();
+ if(key===&#x27;z&#x27;||key===&#x27;y&#x27;){
+   e.preventDefault();
+   $(key===&#x27;y&#x27;||e.shiftKey?&#x27;redo&#x27;:&#x27;undo&#x27;).click();
+ }
+});
+$(&#x27;save&#x27;).onclick=()=&gt;{
+ if(active||!bounds)return;
+ const a=document.createElement(&#x27;a&#x27;);
+ let url;
+ try{
+   const encoded=preview.toDataURL(&#x27;image/png&#x27;).split(&#x27;,&#x27;)[1];
+   if(!encoded)throw Error();
+   const bytes=Uint8Array.from(atob(encoded),c=&gt;c.charCodeAt(0));
+   url=URL.createObjectURL(new Blob([bytes],{type:&#x27;image/png&#x27;}));
+   a.href=url;a.download=white?&#x27;signature-white.png&#x27;:&#x27;signature.png&#x27;;
+   document.body.append(a);a.click();
+   window.parent.postMessage({type:&#x27;sign-export&#x27;},&#x27;*&#x27;);
+   tell(&#x27;PNG 다운로드를 요청했어요.&#x27;);
+ }catch{tell(&#x27;파일을 저장할 수 없어요. 브라우저의 다운로드 설정을 확인하세요.&#x27;)}
+ finally{a.remove();if(url)setTimeout(()=&gt;URL.revokeObjectURL(url),15000)}
+};
+penInfo();$(&#x27;guide&#x27;).onchange();updatePreview();requestAnimationFrame(dimensions);
+
+})();
+&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+<script>
+(()=>{
+ const frame=document.getElementById('pad');
+ window.addEventListener('message',e=>{
+  if(e.source!==frame.contentWindow||!e.data)return;
+  if(e.data.type==='sign-height'&&Number.isFinite(e.data.h))frame.style.height=Math.min(1900,Math.max(240,Math.ceil(e.data.h)+2))+'px';
+  if(e.data.type==='sign-export'&&typeof window.gtag==='function') window.gtag('event','signature_png_download');
+ });
+})();
+</script>
+<p class="privacy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10h14v11H5zM8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></svg>서명은 기기 안에서 처리해요. 공용 기기에서는 저장 후 그림판과 다운로드 폴더를 확인하세요.</p>
+<section id="guide" class="card guide"><h2>서명 이미지 사용법</h2>
+<p><strong>자연스럽게 그리기</strong>　펜 색상과 굵기를 고르고 흰색 그림판에 서명하세요. 설정을 바꾸면 다음 획부터 적용돼요. 기준선과 안내 문구는 파일에 들어가지 않아요. 휴대폰을 가로로 돌리면 더 넓게 쓸 수 있어요.</p>
+<p><strong>투명 배경으로 저장하기</strong>　미리보기의 체크무늬는 투명한 부분이에요. ‘투명’을 선택하면 서명 아래로 문서의 내용이나 배경이 보여요. 밝은 종이처럼 보이게 하려면 ‘흰색’을 선택하세요.</p>
+<p><strong>문서에 넣기</strong>　저장한 PNG를 문서 편집기의 그림 삽입 기능으로 불러오고, 모서리를 당겨 가로세로 비율을 유지하며 크기를 맞추세요. 여백을 직접 맞추려면 ‘여백 자동 자르기’를 끄고 전체 그림판을 저장하세요.</p>
+<p><strong>보관 안내</strong>　이 도구는 손글씨 이미지를 만들어요. 본인 인증이나 문서 위변조 검증 기능은 없어요. 실제 서명 파일은 다른 사람이 재사용할 수 있으니 필요한 곳에만 공유하세요.</p>
+</section></main>
+<footer>그림판은 서명을 이 기기에서 처리하며 외부 서버로 보내지 않습니다. Google 애널리틱스와 애드센스는 방문 통계 및 광고를 위해 쿠키와 접속 정보를 처리할 수 있습니다. <a href="https://policies.google.com/technologies/partner-sites?hl=ko" rel="noopener noreferrer" target="_blank">Google 데이터 이용 안내 ↗</a>
+</footer>
+<div id="toast" role="status"></div>
+</body></html>
